@@ -1,0 +1,401 @@
+{
+  "app": {
+    "name": "Registration System",
+    "subtitle": "Admin Dashboard"
+  },
+  "common": {
+    "loading": "Loading...",
+    "logout": "Logout",
+    "language": "Language",
+    "english": "English",
+    "amharic": "Amharic",
+    "menu": "Menu",
+    "refresh": "Refresh",
+    "excel": "Excel",
+    "export": "Export",
+    "exportCsv": "Export CSV",
+    "exportPdf": "Export PDF",
+    "preparingPdf": "Preparing PDF...",
+    "exporting": "Exporting..."
+    ,
+    "group": "Group",
+    "template": "Template",
+    "status": "Status",
+    "woreda": "Woreda"
+    ,
+    "cancel": "Cancel",
+    "save": "Save",
+    "creating": "Creating..."
+    ,
+    "clear": "Clear",
+    "fromDate": "From Date",
+    "toDate": "To Date"
+  },
+  "nav": {
+    "mainMenu": "Main Menu",
+    "administration": "Administration",
+    "statistics": "Statistics",
+    "register": "Register",
+    "registered": "Registered",
+    "budgeting": "Budgeting",
+    "formTemplates": "Form Templates",
+    "settings": "Settings",
+    "userManagement": "User Management",
+    "activityLogs": "Activity Logs",
+    "analytics": "Analytics",
+    "zoneAudit": "Zone Audit",
+    "mySubmissions": "My Submissions"
+  },
+  "roles": {
+    "superadmin": "Super Admin",
+    "admin": "Admin",
+    "zone_admin": "Zone Admin",
+    "woreda_admin": "Woreda Admin",
+    "user": "User"
+  },
+  "loadingScreens": {
+    "preparingLogin": "Preparing login...",
+    "loadingLogin": "Loading login..."
+  },
+  "pages": {
+    "statistics": {
+      "badge": "Analytics",
+      "title": "Statistics Dashboard",
+      "subtitleAll": "Overview of all registration data and analytics",
+      "subtitleForTemplate": "Showing statistics for {{templateName}}",
+      "exportChartsPdf": "Export Charts PDF"
+      ,
+      "filters": {
+        "selectUser": "Select User",
+        "allGroups": "All Groups",
+        "allTemplates": "All Templates",
+        "allWoredas": "All Woredas"
+      },
+      "quickFilters": {
+        "last30": "Last 30",
+        "thisMonth": "This Month",
+        "thisYear": "This Year",
+        "allTime": "All Time"
+      },
+      "summary": {
+        "totalRegistrations": "Total Registrations",
+        "totalRecords": "Total Records",
+        "averageAge": "Average Age",
+        "averageYearsOfService": "Average Years of Service",
+        "recordsActive": "Records (Active)",
+        "woredasDepartment": "Woredas (Department)"
+      }
+      ,
+      "allWoredasContribution": "All Woredas Contribution"
+      ,
+      "timelineTitle": "Registrations Over Time",
+      "updating": "Updating...",
+      "charts": {
+        "selectGroupToView": "Select a Group to view charts.",
+        "showingChartsForTemplate": "Showing charts for template:",
+        "templatesInGroup": "Templates in group: {{count}}",
+        "previous": "Previous",
+        "next": "Next",
+        "page": "Page {{current}} / {{total}}"
+      }
+      ,
+      "woredaContribution": {
+        "select": "Woreda Contribution: Select a woreda",
+        "value": "Woreda Contribution: {{percent}}%"
+      }
+    },
+    "registered": {
+      "badge": "Registration Management",
+      "title": "Registered Data",
+      "subtitle": "View and manage all registrations",
+      "pdfReport": "PDF Report",
+      "summaryTotal": "Total Registrations",
+      "summaryShowing": "Showing Results",
+      "summarySelectedTemplate": "Selected Template",
+      "selectedNone": "None",
+      "selectedGroupPrefix": "Group: {{groupName}}",
+      "filters": {
+        "title": "Filter Registrations",
+        "subtitle": "Narrow results by date, template, status, and custom fields",
+        "clear": "Clear",
+        "hide": "Hide",
+        "filters": "Filters",
+        "searchLabel": "Search",
+        "searchPlaceholder": "Search by name, email, phone...",
+        "dateLabel": "Registration Date",
+        "from": "From",
+        "to": "To",
+        "filtersLabel": "Filters",
+        "selectGroupFirst": "Select a group first",
+        "userLabel": "User",
+        "allUsers": "All Users",
+        "groupAll": "All Groups",
+        "woredaAll": "All Woredas",
+        "statusAll": "All Statuses",
+        "woredaLabel": "Woreda",
+        "statusLabel": "Status",
+        "statusPending": "Pending",
+        "statusPartiallyApproved": "Partially Approved",
+        "statusApproved": "Approved",
+        "statusRejected": "Rejected",
+        "statusDraft": "Draft",
+        "customFields": "Custom Fields",
+        "sortBy": "Sort By",
+        "sortPlaceholder": "Sort registrations",
+        "sortDateDesc": "Registration Date (Newest First)",
+        "sortDateAsc": "Registration Date (Oldest First)",
+        "sortNameAsc": "Name (A-Z)",
+        "sortNameDesc": "Name (Z-A)",
+        "clearAll": "Clear All Filters"
+      }
+    },
+    "budgeting": {
+      "setup": "Budget Setup",
+      "runReview": "Run & Review"
+    },
+    "userManagement": {
+      "title": "User Management",
+      "subtitle": "Manage system users and permissions",
+      "createUser": "Create User",
+      "tabUsers": "Users",
+      "tabOrganization": "Organization Units",
+      "statsActive": "Active",
+      "statsInactive": "Inactive",
+      "statsTotalUsers": "Total Users",
+      "statsSuperadmins": "Superadmins",
+      "statsAdmins": "Admins",
+      "statsRegularUsers": "Regular Users",
+      "searchUsers": "Search Users",
+      "searchUsersPlaceholder": "Name, email, etc...",
+      "roleLabel": "Role",
+      "statusLabel": "Status",
+      "allRoles": "All Roles",
+      "allStatus": "All Status",
+      "active": "Active",
+      "inactive": "Inactive",
+      "activeStatus": "Active Status",
+      "clearFilter": "Clear Filter",
+      "orgUnitsTitle": "Organization Units",
+      "orgUnitsSubtitle": "Manage Zone, Woreda, and Department hierarchy",
+      "createZone": "Create Zone",
+      "createWoreda": "Create Woreda",
+      "createDepartment": "Create Department",
+      "selectZone": "Select Zone",
+      "zoneNamePlaceholder": "Zone name",
+      "woredaNamePlaceholder": "Woreda name",
+      "departmentNamePlaceholder": "Department name",
+      "creating": "Creating..."
+    },
+    "systemActivity": {
+      "title": "System Activity",
+      "subtitle": "Monitor all system actions and user activity",
+      "exportPdfAudit": "Export PDF Audit",
+      "filtersTitle": "Activity Filters",
+      "filtersSubtitle": "Refine logs by user, action, or keyword.",
+      "searchLabel": "Search Activity",
+      "searchPlaceholder": "Search actions..."
+    },
+    "analytics": {
+      "title": "System Analytics",
+      "subtitle": "Overview of system usage and statistics",
+      "loading": "Loading analytics..."
+    },
+    "settings": {
+      "workspaceBadge": "Workspace Control",
+      "templatesBadge": "Template Management",
+      "title": "Settings",
+      "templatesTitle": "Form Templates",
+      "templatesSubtitle": "Create, review, and configure templates for your organization",
+      "subtitle": "Manage your profile, security preferences, and form configurations",
+      "tabs": {
+        "profile": "Profile Information",
+        "security": "Security & Password"
+      },
+      "profile": {
+        "title": "Personal Information",
+        "subtitle": "Update your personal details and contact info",
+        "fullName": "Full Name",
+        "email": "Email Address",
+        "emailHint": "Used for login and notifications",
+        "save": "Save Changes",
+        "saving": "Saving..."
+      },
+      "security": {
+        "changePasswordTitle": "Change Password",
+        "changePasswordSubtitle": "Ensure your account is using a long, random password to stay secure.",
+        "currentPassword": "Current Password",
+        "newPassword": "New Password",
+        "confirmPassword": "Confirm Password",
+        "minChars": "Min. 6 characters",
+        "updatePassword": "Update Password",
+        "updating": "Updating...",
+        "recommendationsTitle": "Security Recommendations",
+        "recommendation1": "Use a password at least 12 characters long.",
+        "recommendation2": "Include a mix of letters, numbers, and symbols.",
+        "recommendation3": "Avoid using personal information like birthdays or names."
+      },
+      "templates": {
+        "title": "Form Templates",
+        "subtitle": "Create and manage your registration form structures",
+        "newTemplate": "New Template",
+        "newGroup": "New Group",
+        "filters": {
+          "title": "Template Filters",
+          "subtitle": "Refine the list by keyword, status, or owner.",
+          "searchTemplates": "Search Templates",
+          "searchTemplatesPlaceholder": "Search template by name, description, or creator...",
+          "status": "Status",
+          "allStatus": "All Status",
+          "activeOnly": "Active Only",
+          "inactiveOnly": "Inactive Only",
+          "filterByUser": "Filter by User",
+          "clearFilters": "Clear Filters"
+        },
+        "groups": {
+          "title": "Template Groups",
+          "reset": "Reset",
+          "searchGroups": "Search Groups",
+          "searchGroupsPlaceholder": "Search by group name, description, or creator...",
+          "badge": "Group"
+        },
+        "modals": {
+          "createGroupTitle": "Create Template Group",
+          "createGroupSubtitle": "Groups are managed by the creator and used to organize template cards and exports.",
+          "groupName": "Group Name",
+          "description": "Description",
+          "createGroup": "Create Group",
+          "addTemplateTitle": "Add New Template",
+          "addTemplateSubtitle": "Create a template with clean defaults and optional field inheritance.",
+          "templateName": "Template Name",
+          "organizationUnit": "Organization Unit",
+          "selectOrgUnit": "Select organization unit"
+        }
+      }
+    }
+    ,
+    "zoneAudit": {
+      "accessDenied": "This page is only available for Zone Admin and Super Admin.",
+      "title": "Zone Audit",
+      "subtitle": "Validate submissions from woredas in your zone for reliability.",
+      "tabs": {
+        "auditQueue": "Audit Queue",
+        "woredaPerformance": "Woreda Performance",
+        "unaudited": "Unaudited",
+        "audited": "Audited",
+        "approved": "Approved",
+        "rejected": "Rejected"
+      },
+      "pending": {
+        "allPendingGroup": "All Pending Group",
+        "pending": "Pending",
+        "partiallyApproved": "Partially Approved"
+      },
+      "filters": {
+        "woreda": "Woreda",
+        "allWoredas": "All Woredas",
+        "searchByWoreda": "Search by Woreda",
+        "typeWoredaName": "Type woreda name"
+      },
+      "bulk": {
+        "selected": "Selected",
+        "approving": "Approving...",
+        "approveSelected": "Approve Selected",
+        "rejecting": "Rejecting...",
+        "rejectSelected": "Reject Selected",
+        "processing": "Processing audit action, syncing approvals...",
+        "approvingSubmissions": "Approving submissions...",
+        "rejectingSubmissions": "Rejecting submissions..."
+      },
+      "reject": {
+        "promptBulkReason": "Enter rejection reason for selected submissions:",
+        "enterReason": "Enter rejection reason",
+        "title": "Reject Submission #{{id}}"
+      },
+      "details": {
+        "title": "Submission Details #{{id}}",
+        "auditReason": "Audit Reason:"
+      },
+      "performance": {
+        "approvalCycleMonitoring": "Approval Cycle Monitoring",
+        "auditedLabel": "Audited",
+        "totalAudited": "Total Audited"
+      }
+    }
+    ,
+    "register": {
+      "pageTitle": "New Registration",
+      "pageSubtitle": "Complete the form below to register a new member. All fields marked with an asterisk (*) are required.",
+      "formEntry": "Form Entry",
+      "loadingForm": "Loading form...",
+      "selectors": {
+        "selectGroup": "Select Group",
+        "selectRegistrationType": "Select Registration Type",
+        "selectGroupFirst": "Select group first",
+        "selectTemplate": "Select template",
+        "selectGroupPlaceholder": "Select group",
+        "selectTemplatePlaceholder": "Select template",
+        "instruction": "Select a group, then choose a template to load the registration form.",
+        "defaultFormTitle": "Registration Form",
+        "emptyState": "Select group and template to view form fields.",
+        "defaultSuffix": " (Default)"
+      },
+      "actions": {
+        "submit": "Submit Registration",
+        "submitting": "Submitting Registration..."
+      },
+      "placeholders": {
+        "select": "Select {{label}}",
+        "enter": "Enter {{label}}",
+        "enterValue": "Enter value"
+      },
+      "bulk": {
+        "title": "Bulk Upload",
+        "subtitle": "Upload multiple registrations via Excel or CSV",
+        "hideDetails": "Hide Details",
+        "startUpload": "Start Upload",
+        "step1": "1. Select Group and Template",
+        "chooseTemplate": "Choose a template...",
+        "selectGroupFirstDots": "Select group first...",
+        "downloadTitle": "Download Template File",
+        "step2": "2. Upload Filled File",
+        "uploadProcess": "Upload & Process",
+        "uploadingProcessing": "Uploading and processing...",
+        "chooseGroup": "Choose a group...",
+        "download": "Download",
+        "downloadOneTemplate": "Download one template workbook for the selected template.",
+        "downloadGroupWorkbook": "Download a group workbook with one sheet per template.",
+        "clickToUpload": "Click to upload or drag and drop",
+        "fileTypes": "Excel (.xlsx, .xls) or CSV files only",
+        "readyToUpload": "Ready to upload: {{fileName}}",
+        "processing": "Processing..."
+      },
+      "messages": {
+        "noStats": "No statistics available for the selected filters."
+      },
+      "toasts": {
+        "bulkCompleted": "Bulk Upload Completed",
+        "bulkIssues": "Bulk Upload Issues",
+        "duplicateTitle": "Duplicate Registration",
+        "duplicateDesc": "Registration already exists"
+      },
+      "success": {
+        "registrationSubmitted": "Registration submitted successfully!",
+        "templateDownloaded": "Template downloaded successfully.",
+        "groupWorkbookDownloaded": "Grouped template workbook downloaded successfully"
+      },
+      "errors": {
+        "loadTemplates": "Failed to load templates",
+        "loadFieldConfig": "Failed to load field configuration",
+        "uploadFile": "Failed to upload file",
+        "downloadTemplate": "Failed to download template",
+        "submitRegistration": "Failed to submit registration"
+      },
+      "validation": {
+        "selectGroupTemplateFile": "Please select group (and optionally template) plus file",
+        "selectTemplateOrGroupFirst": "Please select a template or group first",
+        "selectGroupAndTemplateFirst": "Please select group and template first",
+        "fillIn": "Please fill in: {{fields}}"
+      }
+    }
+  }
+}

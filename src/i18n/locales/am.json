@@ -1,0 +1,398 @@
+{
+  "app": {
+    "name": "የምዝገባ ስርዓት",
+    "subtitle": "የአስተዳደር ዳሽቦርድ"
+  },
+  "common": {
+    "loading": "በመጫን ላይ...",
+    "logout": "ውጣ",
+    "language": "ቋንቋ",
+    "english": "እንግሊዝኛ",
+    "amharic": "አማርኛ",
+    "menu": "ማውጫ",
+    "refresh": "አድስ",
+    "excel": "ኤክሴል",
+    "export": "ወደ ውጭ ላክ",
+    "exportCsv": "CSV ላክ",
+    "exportPdf": "PDF ላክ",
+    "preparingPdf": "PDF በማዘጋጀት ላይ...",
+    "exporting": "በመላክ ላይ..."
+    ,
+    "group": "ቡድን",
+    "template": "ቴምፕሌት",
+    "status": "ሁኔታ",
+    "woreda": "ወረዳ"
+    ,
+    "cancel": "ተወው",
+    "save": "አስቀምጥ",
+    "creating": "በመፍጠር ላይ..."
+    ,
+    "clear": "አጽዳ",
+    "fromDate": "ከ ቀን",
+    "toDate": "እስከ ቀን"
+  },
+  "nav": {
+    "mainMenu": "ዋና ማውጫ",
+    "administration": "አስተዳደር",
+    "statistics": "ስታቲስቲክስ",
+    "register": "መመዝገብ",
+    "registered": "የተመዘገቡ",
+    "budgeting": "በጀት",
+    "formTemplates": "የቅጽ ቴምፕሌቶች",
+    "settings": "ቅንብሮች",
+    "userManagement": "የተጠቃሚ አስተዳደር",
+    "activityLogs": "የእንቅስቃሴ መዝገቦች",
+    "analytics": "ትንታኔ",
+    "zoneAudit": "የዞን ኦዲት",
+    "mySubmissions": "የኔ ማቅረቦች"
+  },
+  "roles": {
+    "superadmin": "ሱፐር አድሚን",
+    "admin": "አድሚን",
+    "zone_admin": "ዞን አድሚን",
+    "woreda_admin": "ወረዳ አድሚን",
+    "user": "ተጠቃሚ"
+  },
+  "loadingScreens": {
+    "preparingLogin": "መግቢያን በማዘጋጀት ላይ...",
+    "loadingLogin": "መግቢያን በመጫን ላይ..."
+  },
+  "pages": {
+    "statistics": {
+      "badge": "ትንታኔ",
+      "title": "የስታቲስቲክስ ዳሽቦርድ",
+      "subtitleAll": "የሁሉንም የምዝገባ መረጃ እና ትንታኔ አጠቃላይ እይታ",
+      "subtitleForTemplate": "ስታቲስቲክስ ለ {{templateName}} በማሳየት ላይ",
+      "exportChartsPdf": "የቻርቶች PDF ላክ"
+      ,
+      "filters": {
+        "selectUser": "ተጠቃሚ ይምረጡ",
+        "allGroups": "ሁሉም ቡድኖች",
+        "allTemplates": "ሁሉም ቴምፕሌቶች",
+        "allWoredas": "ሁሉም ወረዳዎች"
+      },
+      "quickFilters": {
+        "last30": "ያለፉት 30",
+        "thisMonth": "ይህ ወር",
+        "thisYear": "ይህ ዓመት",
+        "allTime": "ሁሉንም"
+      },
+      "summary": {
+        "totalRegistrations": "ጠቅላላ ምዝገባዎች",
+        "totalRecords": "ጠቅላላ መዝገቦች",
+        "averageAge": "አማካይ እድሜ",
+        "averageYearsOfService": "አማካይ የአገልግሎት ዓመታት",
+        "recordsActive": "መዝገቦች (ንቁ)",
+        "woredasDepartment": "ወረዳዎች (ዲፓርትመንት)"
+      }
+      ,
+      "allWoredasContribution": "የሁሉም ወረዳዎች አስተዋጽኦ"
+      ,
+      "timelineTitle": "ምዝገባዎች በጊዜ ላይ",
+      "updating": "በማዘመን ላይ...",
+      "charts": {
+        "selectGroupToView": "ቻርቶችን ለማየት ቡድን ይምረጡ።",
+        "showingChartsForTemplate": "ቻርቶች ለቴምፕሌት በማሳየት ላይ፦",
+        "templatesInGroup": "በቡድን ውስጥ ቴምፕሌቶች፦ {{count}}",
+        "previous": "ቀዳሚ",
+        "next": "ቀጣይ",
+        "page": "ገጽ {{current}} / {{total}}"
+      }
+      ,
+      "woredaContribution": {
+        "select": "የወረዳ አስተዋጽኦ፦ ወረዳ ይምረጡ",
+        "value": "የወረዳ አስተዋጽኦ፦ {{percent}}%"
+      }
+    },
+    "registered": {
+      "badge": "የምዝገባ አስተዳደር",
+      "title": "የተመዘገቡ መረጃዎች",
+      "subtitle": "ሁሉንም ምዝገባዎች ይመልከቱ እና ያስተዳድሩ",
+      "pdfReport": "PDF ሪፖርት",
+      "summaryTotal": "ጠቅላላ ምዝገባዎች",
+      "summaryShowing": "የታዩ ውጤቶች",
+      "summarySelectedTemplate": "የተመረጠ ቴምፕሌት",
+      "selectedNone": "ምንም",
+      "selectedGroupPrefix": "ቡድን፡ {{groupName}}",
+      "filters": {
+        "title": "ምዝገባዎችን አጣር",
+        "subtitle": "ውጤቶችን በቀን፣ ቴምፕሌት፣ ሁኔታ እና ተጨማሪ መስኮች ያጣሩ",
+        "clear": "አጽዳ",
+        "hide": "ደብቅ",
+        "filters": "ማጣሪያዎች",
+        "searchLabel": "ፈልግ",
+        "searchPlaceholder": "በስም፣ ኢሜይል፣ ስልክ ቁጥር ፈልግ...",
+        "dateLabel": "የምዝገባ ቀን",
+        "from": "ከ",
+        "to": "እስከ",
+        "filtersLabel": "ማጣሪያዎች",
+        "selectGroupFirst": "መጀመሪያ ቡድን ይምረጡ",
+        "userLabel": "ተጠቃሚ",
+        "allUsers": "ሁሉም ተጠቃሚዎች",
+        "groupAll": "ሁሉም ቡድኖች",
+        "woredaAll": "ሁሉም ወረዳዎች",
+        "statusAll": "ሁሉም ሁኔታዎች",
+        "woredaLabel": "ወረዳ",
+        "statusLabel": "ሁኔታ",
+        "statusPending": "በመጠባበቅ ላይ",
+        "statusPartiallyApproved": "በከፊል ጸድቋል",
+        "statusApproved": "ጸድቋል",
+        "statusRejected": "ተቀባይነት አላገኘም",
+        "statusDraft": "ረቂቅ",
+        "customFields": "ተጨማሪ መስኮች",
+        "sortBy": "በመደርደር",
+        "sortPlaceholder": "ምዝገባዎችን ደርድር",
+        "sortDateDesc": "የምዝገባ ቀን (አዲስ ጀምሮ)",
+        "sortDateAsc": "የምዝገባ ቀን (ከአሮጌ ጀምሮ)",
+        "sortNameAsc": "ስም (A-ወ)",
+        "sortNameDesc": "ስም (ወ-A)",
+        "clearAll": "ሁሉንም ማጣሪያዎች አጽዳ"
+      }
+    },
+    "budgeting": {
+      "setup": "የበጀት ዝግጅት",
+      "runReview": "አሂድ እና ገምግም"
+    },
+    "userManagement": {
+      "title": "የተጠቃሚ አስተዳደር",
+      "subtitle": "የስርዓቱን ተጠቃሚዎች እና ፍቃዶች ያስተዳድሩ",
+      "createUser": "ተጠቃሚ ፍጠር",
+      "tabUsers": "ተጠቃሚዎች",
+      "tabOrganization": "የድርጅት ክፍሎች",
+      "statsActive": "ንቁ",
+      "statsInactive": "ያልንቁ",
+      "statsTotalUsers": "ጠቅላላ ተጠቃሚዎች",
+      "statsSuperadmins": "ሱፐር አድሚኖች",
+      "statsAdmins": "አድሚኖች",
+      "statsRegularUsers": "መደበኛ ተጠቃሚዎች",
+      "searchUsers": "ተጠቃሚዎችን ፈልግ",
+      "searchUsersPlaceholder": "ስም፣ ኢሜይል ወዘተ...",
+      "roleLabel": "ሚና",
+      "statusLabel": "ሁኔታ",
+      "allRoles": "ሁሉም ሚናዎች",
+      "allStatus": "ሁሉም ሁኔታ",
+      "active": "ንቁ",
+      "inactive": "ያልንቁ",
+      "activeStatus": "የንቁነት ሁኔታ",
+      "clearFilter": "ማጣሪያ አጽዳ",
+      "orgUnitsTitle": "የድርጅት ክፍሎች",
+      "orgUnitsSubtitle": "የዞን፣ ወረዳ እና ዲፓርትመንት አደረጃጀት ያስተዳድሩ",
+      "createZone": "ዞን ፍጠር",
+      "createWoreda": "ወረዳ ፍጠር",
+      "createDepartment": "ዲፓርትመንት ፍጠር",
+      "selectZone": "ዞን ይምረጡ",
+      "zoneNamePlaceholder": "የዞን ስም",
+      "woredaNamePlaceholder": "የወረዳ ስም",
+      "departmentNamePlaceholder": "የዲፓርትመንት ስም",
+      "creating": "በመፍጠር ላይ..."
+    },
+    "systemActivity": {
+      "title": "የስርዓት እንቅስቃሴ",
+      "subtitle": "የስርዓቱን ሁሉንም እርምጃዎች እና የተጠቃሚ እንቅስቃሴ ይከታተሉ",
+      "exportPdfAudit": "የኦዲት PDF ላክ",
+      "filtersTitle": "የእንቅስቃሴ ማጣሪያዎች",
+      "filtersSubtitle": "መዝገቦችን በተጠቃሚ፣ እርምጃ ወይም ቁልፍ ቃል ያጣሩ።",
+      "searchLabel": "እንቅስቃሴ ፈልግ",
+      "searchPlaceholder": "እርምጃዎችን ፈልግ..."
+    },
+    "analytics": {
+      "title": "የስርዓት ትንታኔ",
+      "subtitle": "የስርዓት አጠቃቀም እና ስታቲስቲክስ አጠቃላይ እይታ",
+      "loading": "ትንታኔን በመጫን ላይ..."
+    },
+    "settings": {
+      "workspaceBadge": "የስራ ቦታ መቆጣጠሪያ",
+      "templatesBadge": "የቴምፕሌት አስተዳደር",
+      "title": "ቅንብሮች",
+      "templatesTitle": "የቅጽ ቴምፕሌቶች",
+      "templatesSubtitle": "ለድርጅትዎ ቴምፕሌቶችን ይፍጠሩ፣ ይገምግሙ እና ያቀናብሩ",
+      "subtitle": "መገለጫዎን፣ የደህንነት ምርጫዎችን እና የቅጽ ቅንብሮችን ያስተዳድሩ",
+      "tabs": {
+        "profile": "የመገለጫ መረጃ",
+        "security": "ደህንነት እና የይለፍ ቃል"
+      },
+      "profile": {
+        "title": "የግል መረጃ",
+        "subtitle": "የግል ዝርዝሮችዎን እና የመገናኛ መረጃን ያዘምኑ",
+        "fullName": "ሙሉ ስም",
+        "email": "ኢሜይል አድራሻ",
+        "emailHint": "ለመግቢያ እና ማሳወቂያዎች ይጠቅማል",
+        "save": "ለውጦችን አስቀምጥ",
+        "saving": "በማስቀመጥ ላይ..."
+      },
+      "security": {
+        "changePasswordTitle": "የይለፍ ቃል ቀይር",
+        "changePasswordSubtitle": "መለያዎ ደህንነቱን ለማሳደግ ረጅም እና የማይገመት የይለፍ ቃል ይጠቀም።",
+        "currentPassword": "የአሁኑ የይለፍ ቃል",
+        "newPassword": "አዲስ የይለፍ ቃል",
+        "confirmPassword": "የይለፍ ቃል አረጋግጥ",
+        "minChars": "ቢያንስ 6 ቁምፊዎች",
+        "updatePassword": "የይለፍ ቃል አዘምን",
+        "updating": "በማዘመን ላይ...",
+        "recommendationsTitle": "የደህንነት ምክሮች",
+        "recommendation1": "ቢያንስ 12 ቁምፊ ያለው የይለፍ ቃል ይጠቀሙ።",
+        "recommendation2": "ፊደላት፣ ቁጥሮች እና ምልክቶችን በመቀላቀል ይጠቀሙ።",
+        "recommendation3": "እንደ የልደት ቀን ወይም ስሞች ያሉ የግል መረጃዎችን አትጠቀሙ።"
+      },
+      "templates": {
+        "title": "የቅጽ ቴምፕሌቶች",
+        "subtitle": "የምዝገባ ቅጾችን መዋቅር ይፍጠሩ እና ያስተዳድሩ",
+        "newTemplate": "አዲስ ቴምፕሌት",
+        "newGroup": "አዲስ ቡድን",
+        "filters": {
+          "title": "የቴምፕሌት ማጣሪያዎች",
+          "subtitle": "ዝርዝሩን በቁልፍ ቃል፣ ሁኔታ ወይም ባለቤት ያጣሩ።",
+          "searchTemplates": "ቴምፕሌቶችን ፈልግ",
+          "searchTemplatesPlaceholder": "በስም፣ መግለጫ ወይም ፈጣሪ ቴምፕሌት ፈልግ...",
+          "status": "ሁኔታ",
+          "allStatus": "ሁሉም ሁኔታ",
+          "activeOnly": "ንቁ ብቻ",
+          "inactiveOnly": "ያልንቁ ብቻ",
+          "filterByUser": "በተጠቃሚ አጣር",
+          "clearFilters": "ማጣሪያዎችን አጽዳ"
+        },
+        "groups": {
+          "title": "የቴምፕሌት ቡድኖች",
+          "reset": "ዳግም አስጀምር",
+          "searchGroups": "ቡድኖችን ፈልግ",
+          "searchGroupsPlaceholder": "በቡድን ስም፣ መግለጫ ወይም ፈጣሪ ፈልግ...",
+          "badge": "ቡድን"
+        },
+        "modals": {
+          "createGroupTitle": "የቴምፕሌት ቡድን ፍጠር",
+          "createGroupSubtitle": "ቡድኖች በፈጣሪው ይተዳደራሉ እና የቴምፕሌት ካርዶችን እና ላክ አገልግሎቶችን ለማደራጀት ይጠቅማሉ።",
+          "groupName": "የቡድን ስም",
+          "description": "መግለጫ",
+          "createGroup": "ቡድን ፍጠር",
+          "addTemplateTitle": "አዲስ ቴምፕሌት ጨምር",
+          "addTemplateSubtitle": "ንጹህ ነባሪዎችን እና አማራጭ የመስክ ውርስ ጋር ቴምፕሌት ይፍጠሩ።",
+          "templateName": "የቴምፕሌት ስም",
+          "organizationUnit": "የድርጅት ክፍል",
+          "selectOrgUnit": "የድርጅት ክፍል ይምረጡ"
+        }
+      }
+    }
+    ,
+    "zoneAudit": {
+      "accessDenied": "ይህ ገፅ ለዞን አድሚን እና ሱፐር አድሚን ብቻ ይገኛል።",
+      "title": "የዞን ኦዲት",
+      "subtitle": "በዞንዎ ውስጥ ከወረዳዎች የሚመጡ ማቅረቦችን ለትክክለኛነት ያረጋግጡ።",
+      "tabs": {
+        "auditQueue": "የኦዲት ተራ",
+        "woredaPerformance": "የወረዳ አፈጻጸም",
+        "unaudited": "ያልተኦዲት",
+        "audited": "የተኦዲት",
+        "approved": "ጸድቋል",
+        "rejected": "ተቀባይነት አላገኘም"
+      },
+      "pending": {
+        "allPendingGroup": "ሁሉም የተጠባበቁ ቡድኖች",
+        "pending": "በመጠባበቅ ላይ",
+        "partiallyApproved": "በከፊል ጸድቋል"
+      },
+      "filters": {
+        "woreda": "ወረዳ",
+        "allWoredas": "ሁሉም ወረዳዎች",
+        "searchByWoreda": "በወረዳ ፈልግ",
+        "typeWoredaName": "የወረዳ ስም ያስገቡ"
+      },
+      "bulk": {
+        "selected": "የተመረጡ",
+        "approving": "በማጽደቅ ላይ...",
+        "approveSelected": "የተመረጡትን አጽድቅ",
+        "rejecting": "በመከልከል ላይ...",
+        "rejectSelected": "የተመረጡትን ከልክል",
+        "processing": "የኦዲት እርምጃን በማካሄድ ላይ፣ ማጽደቃትን በማስማማት...",
+        "approvingSubmissions": "ማቅረቦችን በማጽደቅ ላይ...",
+        "rejectingSubmissions": "ማቅረቦችን በመከልከል ላይ..."
+      },
+      "reject": {
+        "promptBulkReason": "ለተመረጡ ማቅረቦች የመከልከያ ምክንያት ያስገቡ፦",
+        "enterReason": "የመከልከያ ምክንያት ያስገቡ",
+        "title": "ማቅረብ #{{id}} ከልክል"
+      },
+      "details": {
+        "title": "የማቅረብ ዝርዝሮች #{{id}}",
+        "auditReason": "የኦዲት ምክንያት፦"
+      },
+      "performance": {
+        "approvalCycleMonitoring": "የማጽደቅ ዙር ክትትል",
+        "auditedLabel": "የተኦዲት",
+        "totalAudited": "ጠቅላላ የተኦዲት"
+      }
+    }
+    ,
+    "register": {
+      "pageTitle": "አዲስ ምዝገባ",
+      "pageSubtitle": "አዲስ አባል ለመመዝገብ ከታች ቅጹን ይሙሉ። በኮከብ (*) የታመለኩ መስኮች አስፈላጊ ናቸው።",
+      "formEntry": "የቅጽ መሙያ",
+      "loadingForm": "ቅጹን በመጫን ላይ...",
+      "selectors": {
+        "selectGroup": "ቡድን ይምረጡ",
+        "selectRegistrationType": "የምዝገባ አይነት ይምረጡ",
+        "selectGroupFirst": "መጀመሪያ ቡድን ይምረጡ",
+        "selectTemplate": "ቴምፕሌት ይምረጡ",
+        "selectGroupPlaceholder": "ቡድን ይምረጡ",
+        "selectTemplatePlaceholder": "ቴምፕሌት ይምረጡ",
+        "instruction": "ቡድን ይምረጡ እና ቅጹን ለመጫን ቴምፕሌት ይምረጡ።",
+        "defaultFormTitle": "የምዝገባ ቅጽ",
+        "emptyState": "መስኮችን ለማየት ቡድን እና ቴምፕሌት ይምረጡ።",
+        "defaultSuffix": " (ነባሪ)"
+      },
+      "actions": {
+        "submit": "ምዝገባ አስገባ",
+        "submitting": "ምዝገባ በመላክ ላይ..."
+      },
+      "placeholders": {
+        "select": "{{label}} ይምረጡ",
+        "enter": "{{label}} ያስገቡ",
+        "enterValue": "ዋጋ ያስገቡ"
+      },
+      "bulk": {
+        "title": "ጅምላ ማስገባት",
+        "subtitle": "ብዙ ምዝገባዎችን በExcel ወይም CSV ያስገቡ",
+        "hideDetails": "ዝርዝሮችን ደብቅ",
+        "startUpload": "ማስገባት ጀምር",
+        "step1": "1. ቡድን እና ቴምፕሌት ይምረጡ",
+        "chooseTemplate": "ቴምፕሌት ይምረጡ...",
+        "selectGroupFirstDots": "መጀመሪያ ቡድን ይምረጡ...",
+        "downloadTitle": "የቴምፕሌት ፋይል አውርድ",
+        "step2": "2. የተሞላ ፋይል ያስገቡ",
+        "uploadProcess": "አስገባ እና አስኬድ",
+        "uploadingProcessing": "በመስቀል እና በማስኬድ ላይ...",
+        "chooseGroup": "ቡድን ይምረጡ...",
+        "download": "አውርድ",
+        "downloadOneTemplate": "ለተመረጠው ቴምፕሌት አንድ የቴምፕሌት ወርክቡክ አውርድ።",
+        "downloadGroupWorkbook": "በእያንዳንዱ ቴምፕሌት አንድ ሺት ያለው የቡድን ወርክቡክ አውርድ።",
+        "clickToUpload": "ለማስገባት ጠቅ ያድርጉ ወይም ጎትተው ይጣሉ",
+        "fileTypes": "Excel (.xlsx, .xls) ወይም CSV ፋይሎች ብቻ",
+        "readyToUpload": "ለመስቀል ዝግጁ፦ {{fileName}}",
+        "processing": "በማስኬድ ላይ..."
+      },
+      "toasts": {
+        "bulkCompleted": "ጅምላ ማስገባት ተጠናቀቀ",
+        "bulkIssues": "በጅምላ ማስገባት ላይ ችግኝ",
+        "duplicateTitle": "የተደጋገመ ምዝገባ",
+        "duplicateDesc": "ምዝገባው አስቀድሞ አለ"
+      },
+      "success": {
+        "registrationSubmitted": "ምዝገባ በተሳካ ሁኔታ ተላከ!",
+        "templateDownloaded": "ቴምፕሌት በተሳካ ሁኔታ ወርዷል።",
+        "groupWorkbookDownloaded": "የቡድን የቴምፕሌት ወርክቡክ በተሳካ ሁኔታ ወርዷል"
+      },
+      "errors": {
+        "loadTemplates": "ቴምፕሌቶችን መጫን አልተቻለም",
+        "loadFieldConfig": "የመስክ ቅንብር መጫን አልተቻለም",
+        "uploadFile": "ፋይል ማስገባት አልተቻለም",
+        "downloadTemplate": "ቴምፕሌት ማውረድ አልተቻለም",
+        "submitRegistration": "ምዝገባ መላክ አልተቻለም"
+      },
+      "validation": {
+        "selectGroupTemplateFile": "እባክዎ ቡድን (እና አማራጭ ቴምፕሌት) እና ፋይል ይምረጡ",
+        "selectTemplateOrGroupFirst": "እባክዎ ቴምፕሌት ወይም ቡድን መጀመሪያ ይምረጡ",
+        "selectGroupAndTemplateFirst": "እባክዎ ቡድን እና ቴምፕሌት መጀመሪያ ይምረጡ",
+        "fillIn": "እባክዎ ይሙሉ፦ {{fields}}"
+      }
+    }
+  }
+}
